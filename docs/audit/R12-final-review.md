@@ -4,7 +4,7 @@ The integration branch incorporates the R04–R11 stacked history and copies the
 
 ## Verified evidence
 
-The R11 integrated CI run [48304236136](https://github.com/goneyak/revenue-forecast-deal-optimizer/actions/runs/48304236136) passed 22 tests, all nine reproduction commands, dependency validation and cross-output consistency assertions. The README values agree with the historical R02, R03 and corrected R10/R11 runs. Final R12 CI must independently pass before integration into main.
+The R11 integrated CI run 48304236136 passed 22 tests, all nine reproduction commands, dependency validation and cross-output consistency assertions. The README values agree with the historical R02, R03 and corrected R10/R11 runs. Final R12 CI must independently pass before integration into main.
 
 | Metric | Historical report | Legacy reproduction | Corrected |
 |---|---:|---:|---:|

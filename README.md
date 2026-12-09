@@ -18,7 +18,9 @@ A merchant decision-support pipeline for 30-day revenue forecasting and conditio
 
 **The corrected model does not outperform the historical mean at the original 30-day horizon (6.60% vs. 6.40% MAPE). No scenario satisfies the original financial-proxy assumptions after correction.** These are findings, not a claim of improved forecast accuracy or real-world campaign performance.
 
-[Technical reassessment](docs/audit/R06-model-reassessment.md) · [Verified integrated CI run](https://github.com/goneyak/revenue-forecast-deal-optimizer/actions/runs/48209674701)
+[Technical reassessment](docs/audit/R06-model-reassessment.md) · Verified integrated CI run (run 48209674701)
+
+*Run and PR numbers refer to the private development archive of this project and are not publicly accessible.*
 
 ## 1. Original industry project
 
@@ -119,7 +121,7 @@ The final nominal 85% empirical baseline forecast band uses a half-width of appr
 
 **Original team members:** Marcie (Kaixuan) Ma (SARIMA), Jisu Um (Prophet), Goyeun Yun (XGBoost). The original report is a team artifact; the other forecasting implementations are not included.
 
-**Post-project work:** This repository includes a separately documented, AI-assisted retrospective review and corrective implementation. It is not represented as work performed for the original client or as a team-authored submission. The audit trail and PR history distinguish later changes from the original project.
+**Post-project work:** This repository includes a separately documented, AI-assisted retrospective review and corrective implementation. It is not represented as work performed for the original client or as a team-authored submission. The audit documents distinguish later changes from the original project; the development PR history is kept in a private archive.
 
 ## 5. Verify the software without project data
 

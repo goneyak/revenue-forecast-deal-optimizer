@@ -1,6 +1,6 @@
 # R06 — XGBoost reassessment
 
-Evidence: [successful common-origin benchmark run 48205677281](https://github.com/goneyak/revenue-forecast-deal-optimizer/actions/runs/48205677281), head e697300b20a080797c2a33be4a0bfa0b32984819. Original dataset, hyperparameters and four fixed origins retained. These are post-project results, not the original team submission.
+Evidence: successful common-origin benchmark run 48205677281, head e697300b20a080797c2a33be4a0bfa0b32984819. Original dataset, hyperparameters and four fixed origins retained. These are post-project results, not the original team submission.
 
 ## MAPE (%) by cumulative forecast prefix
 

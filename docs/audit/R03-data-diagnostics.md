@@ -1,6 +1,6 @@
 # R03 — Data diagnostics
 
-Evidence: [successful run 48204463747](https://github.com/goneyak/revenue-forecast-deal-optimizer/actions/runs/48204463747).
+Evidence: successful run 48204463747.
 
 | Metric | Observed value |
 |---|---:|

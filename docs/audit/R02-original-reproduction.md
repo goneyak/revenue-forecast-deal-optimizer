@@ -26,4 +26,4 @@ Local clone was blocked by network/DNS restrictions in the audit environment, so
 
 ## Verified reproduction results
 
-[Run 48204124007](https://github.com/goneyak/revenue-forecast-deal-optimizer/actions/runs/48204124007) completed successfully on the unmodified original source. MAPE 6.453076833437806%; within 10% 80.83333333333333%; 120 scenario rows considered, 64 passing the initial model filter, 18 positive profit/ROI proxy rows across 14 unique dates. These are legacy results with known leakage, not prospective model validation.
+Run 48204124007 completed successfully on the unmodified original source. MAPE 6.453076833437806%; within 10% 80.83333333333333%; 120 scenario rows considered, 64 passing the initial model filter, 18 positive profit/ROI proxy rows across 14 unique dates. These are legacy results with known leakage, not prospective model validation.

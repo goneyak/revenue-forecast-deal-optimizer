@@ -26,8 +26,8 @@ The runner records the commit, initial working-tree status, platform, Python ver
 
 R09 head 281aba7e3931acbafe225ec9e07db79769ba635f:
 
-- [R08 workflow on R09](https://github.com/goneyak/revenue-forecast-deal-optimizer/actions/runs/48207797587): 22 tests passed; MAPE 6.60075178197715%, within 10% 80.0%, empirical half-width 16950.43332801439, forward coverage 0.8. Recommendation counts: 120 total, 4 model-eligible, 0 financially eligible.
-- [R05 workflow on R09](https://github.com/goneyak/revenue-forecast-deal-optimizer/actions/runs/48207797503): historical mean MAPE 6.395817%; 28-day mean 6.400931%; corrected XGBoost 6.600752%.
-- [R07 workflow on R09](https://github.com/goneyak/revenue-forecast-deal-optimizer/actions/runs/48207797559) and [R04 workflow on R09](https://github.com/goneyak/revenue-forecast-deal-optimizer/actions/runs/48207797458): success.
+- R08 workflow on R09 (run 48207797587): 22 tests passed; MAPE 6.60075178197715%, within 10% 80.0%, empirical half-width 16950.43332801439, forward coverage 0.8. Recommendation counts: 120 total, 4 model-eligible, 0 financially eligible.
+- R05 workflow on R09 (run 48207797503): historical mean MAPE 6.395817%; 28-day mean 6.400931%; corrected XGBoost 6.600752%.
+- R07 workflow on R09 (run 48207797559) and R04 workflow on R09 (run 48207797458): success.
 
 These are verified pre-consolidation results. The new R10 workflow must pass independently before marking R10 complete. The original historical project and corrected re-evaluation are separate; observed synthetic-data performance does not establish production performance or causal advertising impact.
