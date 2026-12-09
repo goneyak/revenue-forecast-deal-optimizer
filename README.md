@@ -18,9 +18,9 @@ A merchant decision-support pipeline for 30-day revenue forecasting and conditio
 
 **The corrected model does not outperform the historical mean at the original 30-day horizon (6.60% vs. 6.40% MAPE). No scenario satisfies the original financial-proxy assumptions after correction.** These are findings, not a claim of improved forecast accuracy or real-world campaign performance.
 
-[Technical reassessment](docs/audit/R06-model-reassessment.md) · Verified integrated CI run (run 48209674701)
+[Technical reassessment](docs/audit/R06-model-reassessment.md) · [Public code-only CI verification](https://github.com/goneyak/revenue-forecast-deal-optimizer/actions/runs/48319862121) · Historical integrated CI run (48209674701)
 
-*Run and PR numbers refer to the private development archive of this project and are not publicly accessible.*
+*Historical run and PR numbers refer to the private development archive. The linked public CI verifies the code-only edition using invented fixtures.*
 
 ## 1. Original industry project
 
@@ -60,7 +60,7 @@ flowchart LR
 
 ## 3. Post-project technical reassessment
 
-The retrospective work is separate from the original team submission. The original team attribution, XGBoost hyperparameters, scenario multipliers and historical financial objective remain preserved. The original report and dataset are excluded from this checkout; their historical versions require access and retention review.
+The retrospective work is separate from the original team submission. The original team attribution, XGBoost hyperparameters, scenario multipliers and historical financial objective remain preserved. The original report and dataset are excluded from this independently initialized public repository and retained in the private development archive; retention and disclosure permissions remain subject to review.
 
 | Engineering issue | Correction |
 |---|---|
@@ -156,6 +156,6 @@ For other operating systems, `requirements.txt` is available; numerical equivale
 - Weak lagged signals and the single large Black Friday observation limit conclusions from the proxy data.
 - Model scores are retrospective, based on reused folds; no independent production evaluation has been performed.
 - Spend-path simulations are associational and are not a causal model, budget allocation optimizer, or proof of actual ROI.
-- Original sponsor disclosure permissions and dataset redistribution rights have not been independently established. The original report is excluded from this checkout; the code license does not establish sponsor or dataset rights. Earlier Git objects, refs and artifacts remain subject to review.
+- Original sponsor disclosure permissions and dataset redistribution rights have not been independently established. The original report is excluded from this checkout; the code license does not establish sponsor or dataset rights. Historical Git objects, refs and artifacts in the private archive, and any previously distributed copies, remain subject to review.
 
 See the [audit index](docs/audit/README.md), [reproducibility protocol](docs/audit/R10-reproducibility.md).
