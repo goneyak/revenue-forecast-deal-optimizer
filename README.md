@@ -119,7 +119,7 @@ The final nominal 85% empirical baseline forecast band uses a half-width of appr
 - Built scenario-based recommendation logic with growth, efficiency and balanced scores.
 - Packaged the integrated pipeline for reproducible delivery.
 
-**Original team members:** Marcie (Kaixuan) Ma (SARIMA), Jisu Um (Prophet), Goyeun Yun (XGBoost). The original report is a team artifact; the other forecasting implementations are not included.
+**Original team:** three members; teammates implemented the SARIMA and Prophet models, and Goyeun Yun implemented XGBoost. The original report is a team artifact; the other forecasting implementations are not included.
 
 **Post-project work:** This repository includes a separately documented, AI-assisted retrospective review and corrective implementation. It is not represented as work performed for the original client or as a team-authored submission. The audit documents distinguish later changes from the original project; the development PR history is kept in a private archive.
 
