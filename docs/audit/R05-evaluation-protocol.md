@@ -10,6 +10,6 @@ This retrospective evaluation uses the original unmodified synthetic CSV and the
 - Reject missing days, nonpositive revenue and invalid fold geometry. The current synthetic dataset meets these requirements.
 - Persist individual predictions, fold metrics, aggregated metrics and a fold manifest. CI validates metric formulas, fold geometry and fixed-origin baseline behavior in addition to R04 regression tests.
 
-Run: `python evaluation/benchmark.py`.
+Run with a separately authorized local input: `python evaluation/benchmark.py`. The current public CI tests evaluation mechanics without the historical dataset.
 
 R05 adds the evaluation machinery; R06 interprets the observed results. The folds are reused from the original project and therefore do not constitute a pristine independent external test. No causal or production-performance claim is warranted.

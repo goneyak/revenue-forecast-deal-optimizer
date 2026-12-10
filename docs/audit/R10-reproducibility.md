@@ -20,7 +20,7 @@ The pinned dependency snapshot records versions observed in successful Linux CI.
 
 The earlier consolidated CI ran full reproduction. The current public workflow runs offline fixture tests only. Historical data-dependent workflows are excluded from the current checkout. Historical CI reconciled the benchmark and backtest metrics and the recommendation and sensitivity output counts.
 
-The runner records the commit, initial working-tree status, platform, Python version, dependency freeze, input CSV and dependency snapshot hashes, commands, status, and SHA-256 hashes of key outputs in outputs/reproduction/. The CI artifact is retained for 30 days; download for durable archival. Git-tracked audit documents retain headline results and links without committing generated transaction-level outputs. The final review should preserve a compact verified summary.
+The runner records the commit, initial working-tree status, platform, Python version, dependency freeze, input CSV and dependency snapshot hashes, commands, status, and SHA-256 hashes of key outputs in outputs/reproduction/. The CI artifact is retained for 30 days; download for durable archival. Git-tracked audit documents retain headline results and links without committing generated transaction-level outputs. The [integrated review](R12-final-review.md) preserves the verified historical summary.
 
 ## Verified evidence before consolidation
 
@@ -30,4 +30,4 @@ R09 head 281aba7e3931acbafe225ec9e07db79769ba635f:
 - R05 workflow on R09 (run 48207797503): historical mean MAPE 6.395817%; 28-day mean 6.400931%; corrected XGBoost 6.600752%.
 - R07 workflow on R09 (run 48207797559) and R04 workflow on R09 (run 48207797458): success.
 
-These are verified pre-consolidation results. The new R10 workflow must pass independently before marking R10 complete. The original historical project and corrected re-evaluation are separate; observed synthetic-data performance does not establish production performance or causal advertising impact.
+These are verified pre-consolidation results. Subsequent integrated run 48209674701 passed 22 tests and all nine reproduction commands, with the same headline metrics. The [public offline CI run 48324571959](https://github.com/goneyak/revenue-forecast-deal-optimizer/actions/runs/48324571959) passed 22 fixture-based tests; it did not reproduce the historical dataset. The original historical project and corrected re-evaluation are separate; observed synthetic-data performance does not establish production performance or causal advertising impact.
