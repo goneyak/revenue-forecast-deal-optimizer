@@ -14,4 +14,4 @@ The audit operates on the fixed model-eligible scenarios only. The primary finan
 
 ## Verification
 
-Four new regression tests cover absolute-error quantiles, forward-only coverage, stale calibration rejection and fixed-gate sensitivity. CI executes all tests, all three forecast/recommendation consumers and reconciles the historical default sensitivity row against the final recommendation count. See the PR run for actual coverage, candidate and sensitivity results.
+Four new regression tests cover absolute-error quantiles, forward-only coverage, stale calibration rejection and fixed-gate sensitivity. Historical integrated CI executed the tests and forecast/recommendation consumers and reconciled the default sensitivity row against final recommendation counts. The observed coverage and counts are recorded in [reproducibility](R10-reproducibility.md). Current public CI runs offline regression tests only.

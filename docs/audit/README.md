@@ -2,7 +2,7 @@
 
 The original industry-sponsored team project and its April 2026 report are preserved. These documents track the later AI-assisted reassessment. The numerical history must not be mistaken for independent external validation or revised original team results.
 
-Run and PR numbers refer to the private development archive of this project and are not publicly accessible.
+Historical run and PR numbers refer to the private development archive. The independently initialized public edition has separate Git history and offline fixture-based CI.
 
 | Stage | Evidence |
 |---|---|
@@ -29,4 +29,4 @@ R01–R03 were developed in independent PRs and their files are incorporated in 
 - Recommendation counts: 120 total, 4 model-eligible, 0 financially eligible.
 - Historical mean MAPE: 6.395817%; 28-day mean MAPE: 6.400931%.
 
-CI artifacts expire according to repository retention settings; the tracked findings remain. Final integration and disclosure review are separate from these numerical results.
+Historical CI artifacts expire according to retention settings; the tracked findings remain. See [current public CI and reproduction instructions](R10-reproducibility.md). The later exploratory design diagnostics are retained privately; their high-level limitations are summarized in the [project README](../../README.md). Disclosure and retention rights remain separate from technical verification.

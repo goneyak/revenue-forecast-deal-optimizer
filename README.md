@@ -18,9 +18,9 @@ A merchant decision-support pipeline for 30-day revenue forecasting and conditio
 
 **The corrected model does not outperform the historical mean at the original 30-day horizon (6.60% vs. 6.40% MAPE). No scenario satisfies the original financial-proxy assumptions after correction.** These are findings, not a claim of improved forecast accuracy or real-world campaign performance.
 
-[Technical reassessment](docs/audit/R06-model-reassessment.md) · Verified integrated CI run (run 48209674701)
+[Technical reassessment](docs/audit/R06-model-reassessment.md) · [Public CI](https://github.com/goneyak/revenue-forecast-deal-optimizer/actions/runs/48324571959) · Historical integrated run 48209674701
 
-*Run and PR numbers refer to the private development archive of this project and are not publicly accessible.*
+*Public CI verifies the code-only edition using invented fixtures. Data-dependent results are historical experiments recorded in the private development archive.*
 
 ## 1. Original industry project
 
@@ -60,7 +60,7 @@ flowchart LR
 
 ## 3. Post-project technical reassessment
 
-The retrospective work is separate from the original team submission. The original team attribution, XGBoost hyperparameters, scenario multipliers and historical financial objective remain preserved. The original report and dataset are excluded from this checkout; their historical versions require access and retention review.
+The retrospective work is separate from the original team submission. The original team attribution, XGBoost hyperparameters, scenario multipliers and historical financial objective remain preserved. The original report and dataset are excluded from this independently initialized public repository and retained in the private archive, subject to applicable retention and disclosure permissions.
 
 | Engineering issue | Correction |
 |---|---|
@@ -150,12 +150,19 @@ For other operating systems, `requirements.txt` is available; numerical equivale
 | Sensitivity and break-even results | `recommendations/revenue/sensitivity_grid.csv`, `break_even_candidates.csv` |
 | Reproduction evidence | `reproduction/manifest.json` |
 
-## 6. Data and limitations
+## 6. Limitations and future directions
 
-- Input: `data/raw/synthetic_ecommerce_data.csv`; 100,000 synthetic transactions over 366 consecutive days (2023-12-07 to 2024-12-06). The original generator and independent dataset-license documentation are not supplied. This input is excluded from the checkout; do not commit or upload a local copy.
-- Weak lagged signals and the single large Black Friday observation limit conclusions from the proxy data.
-- Model scores are retrospective, based on reused folds; no independent production evaluation has been performed.
-- Spend-path simulations are associational and are not a causal model, budget allocation optimizer, or proof of actual ROI.
-- Original sponsor disclosure permissions and dataset redistribution rights have not been independently established. The original report is excluded from this checkout; the code license does not establish sponsor or dataset rights. Earlier Git objects, refs and artifacts remain subject to review.
+- **Data representativeness:** The historical experiments use a synthetic e-commerce dataset with 366 daily observations. Weak lagged signals, a single large peak and an unverified data-generating process constrain generalization to real-world merchant operations.
+- **Forecast performance:** Under the same rolling-origin evaluation, XGBoost achieved a 30-day MAPE of 6.60%, compared with 6.40% for the historical mean. Subsequent feature ablation and alternative forecasting experiments did not establish a consistent advantage over simple baselines. These exploratory comparisons reused the original four evaluation origins.
+- **Scenario extrapolation:** All four original advertising-spend scenarios exceeded the historical observed maximum daily spend. Subsequent sensitivity experiments revealed saturation in the conditional model response as spend increased. This limits the reliability of extrapolated revenue estimates; the current pipeline does not enforce a distribution-support gate.
+- **Decision validity:** Scenario-based revenue changes are conditional predictions, not causal advertising effects. None of the original scenarios satisfied the financial eligibility criteria after correction. The financial proxy and empirical forecast band do not establish actual profitability or uplift uncertainty.
 
-See the [audit index](docs/audit/README.md), [reproducibility protocol](docs/audit/R10-reproducibility.md).
+Future work should prioritize representative operational data, independent forecasting evaluation, validation of scenario support and causal estimation of promotional effects. The existing model, scenario settings and original research record are preserved.
+
+## 7. Data availability and documentation
+
+The historical input was `data/raw/synthetic_ecommerce_data.csv` (100,000 transaction records, 2023-12-07 to 2024-12-06), described as synthetic in the original project. The original input, report and detailed subsequent design-diagnostic results are not distributed in this public edition. Use separately authorized local inputs only; see [local data](data/raw/README.md).
+
+Original sponsor disclosure permissions, dataset redistribution rights and the scope of the code license remain unverified. Historical Git objects, refs and artifacts in the private archive, and previously distributed copies, remain subject to review.
+
+[Technical documentation](docs/audit/README.md) · [Reproducibility protocol](docs/audit/R10-reproducibility.md)

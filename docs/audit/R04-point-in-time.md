@@ -9,6 +9,6 @@ Post-project correction of F01–F04 and the historical-spend mutation in F06. T
 - Both recommendation implementations preserve observed historical spend. Spend retains its original lag semantics: a plan beginning on forecast day one cannot affect that day's prediction through lagged spend.
 - The forecast-origin holdout perturbation tests cover both recorded feature rows and recursive predictions; tests also cover training-prefix invariance and rejection of historical plan dates.
 
-The existing interval calibration and scoring formulas are not corrected here; regenerate backtest metrics before running forecasting or recommendations. Their interpretation, candidate eligibility, and sensitivity will be reviewed in R07–R08. R05–R06 will establish the final aligned baseline comparison and corrected evaluation. No causal claim is supported by scenario simulations.
+At this historical stage, interval calibration and scoring formulas were not yet corrected. Subsequent [evaluation](R05-evaluation-protocol.md), [deal validation](R07-deal-validation.md) and [calibration](R08-uncertainty-sensitivity.md) stages address these issues. Regenerate backtest metrics before running forecasts or recommendations. No causal claim is supported by scenario simulations.
 
-CI executes the regression tests and all original pipeline entry points. Status is determined by the linked PR checks, not by this document.
+The historical CI exercised the pipeline entry points. Current public CI uses offline fixtures; see [reproducibility](R10-reproducibility.md).

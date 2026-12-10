@@ -35,4 +35,4 @@ Reviewed the README, original executive summary, raw-data README, license, depen
 
 ## Status
 
-R01 static review complete. Runtime reproduction, statistical validation, fixes, and automated tests remain outstanding. Next: R02 historical reproduction.
+This document records the initial static audit before corrective work. Subsequent stages completed historical reproduction, implementation corrections, comparative evaluation and regression testing. See the [audit index](README.md) and [integrated review](R12-final-review.md) for later evidence. The findings above describe the original code snapshot, not unresolved defects in the current implementation.

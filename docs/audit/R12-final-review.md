@@ -1,10 +1,10 @@
 # R12 — Integrated final review
 
-The integration branch incorporates the R04–R11 stacked history and copies the R01–R03 audit and diagnostic files into the same candidate release. The R02/R03 workflows are retained as manual diagnostics; the integrated CI is the automatic check. The independent stage PRs remain historical review records. PR #1 is a separate, overlapping leakage fix and is deliberately excluded from this release.
+This is a historical record of the integrated private development candidate, not the current public repository's PR state. The integration combined the R04–R11 stacked history with R01–R03 audit and diagnostic files. Its independent stage PRs and manual diagnostics belong to the historical development record.
 
 ## Verified evidence
 
-The R11 integrated CI run 48304236136 passed 22 tests, all nine reproduction commands, dependency validation and cross-output consistency assertions. The README values agree with the historical R02, R03 and corrected R10/R11 runs. Final R12 CI must independently pass before integration into main.
+The R11 integrated CI run 48304236136 passed 22 tests, all nine reproduction commands, dependency validation and cross-output consistency assertions. The README values agree with the historical R02, R03 and corrected R10/R11 runs. The subsequent independently initialized public edition uses offline fixture-based CI; the [public verification record](R10-reproducibility.md) distinguishes that check from the data-dependent historical results.
 
 | Metric | Historical report | Legacy reproduction | Corrected |
 |---|---:|---:|---:|
@@ -30,8 +30,8 @@ All original TARGET_CONFIGS, including XGBoost model hyperparameters, match the 
 
 ## Release limitations and decisions
 
-The source is a synthetic proxy, not a validated production dataset. The original dataset generator, independent redistribution-license documentation and sponsor disclosure permissions have not been independently established. The original partner-facing report and input CSV are excluded from the current checkout. Their earlier Git objects and historical CI artifacts are not purged by this change; private preservation and rights review remain required. Preserving an existing artifact does not establish authorization to make it public. Review these permissions before further public distribution or external portfolio promotion. Do not infer a legal clearance from this technical review.
+The source is a synthetic proxy, not a validated production dataset. The original dataset generator, independent redistribution-license documentation and sponsor disclosure permissions have not been independently established. The original partner-facing report and input CSV are excluded from the current checkout. The original files and historical Git objects and CI artifacts remain in the private development archive; retention and disclosure permissions remain subject to review. Preserving an existing artifact does not establish authorization to make it public. Review these permissions before further public distribution or external portfolio promotion. Do not infer a legal clearance from this technical review.
 
 The fixed Linux environment is a version snapshot, not a hash-verified or cross-platform lock. The calibration band is marginal, not a causal uplift interval. Reused evaluation folds and weak temporal signals limit generalization. No model was replaced and no threshold was tuned to force a recommendation.
 
-The release candidate is submitted for review as a single main-targeted PR. Main is unchanged until an authorized merge; earlier independent/stacked PRs should not be merged on top of this integration candidate.
+This page preserves the historical integrated results and does not describe an active release candidate. The current public repository has separate Git history and excludes the historical input and report.
