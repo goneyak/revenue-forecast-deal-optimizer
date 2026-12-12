@@ -26,7 +26,7 @@ Original source: commit `c5da468209f864d758877cee9e116f93fb1033d0`. Git blob com
 | report/executive-summary.html | 1c574001506b1cf70ab2ceea17dca7bcf973e65e |
 | LICENSE | 579cb21e5f4a240f24193a1281889d03f446a8ad |
 
-All original TARGET_CONFIGS, including XGBoost model hyperparameters, match the original source text. Original scenario multipliers, score weights and default financial proxy objective are preserved; eligibility, calibration and information-availability handling are corrected. The README distinguishes the original team contribution and the AI-assisted retrospective work.
+All original TARGET_CONFIGS, including XGBoost model hyperparameters, match the original source text. Original scenario multipliers, score weights and default financial proxy objective are preserved; eligibility, calibration and information-availability handling are corrected. The README distinguishes the original team contribution and the retrospective work.
 
 ## Release limitations and decisions
 
