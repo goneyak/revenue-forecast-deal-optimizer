@@ -31,7 +31,7 @@ Reviewed the README, original executive summary, raw-data README, license, depen
 - R04 tests should demonstrate that changing future targets or actual ad metrics cannot alter origin-safe inputs or forecasts.
 - R05–R06 must compare identical origins, target definitions, horizons and metrics, with no access to future observed values.
 - R07–R08 must keep historical observations immutable, distinguish scenario rows from unique dates, and avoid causal or guaranteed-profit claims.
-- R11 must disclose synthetic-data and deployment-validation limits; do not expand sponsor details without permission.
+- R11 must disclose synthetic-data and deployment-validation limits.
 
 ## Status
 

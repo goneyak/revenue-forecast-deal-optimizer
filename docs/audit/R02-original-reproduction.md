@@ -22,7 +22,7 @@ Python 3.11 is a reproduction-environment choice, not a verified original versio
 
 See the R02 original reproduction workflow run summary and its `r02-original-reproduction` artifact. The run was inspected successfully. Reported metrics remain historical; reproduced metrics are separate.
 
-Local clone was blocked by network/DNS restrictions in the audit environment, so execution is delegated to repository CI.
+Execution is delegated to repository CI.
 
 ## Verified reproduction results
 

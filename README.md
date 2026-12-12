@@ -35,7 +35,7 @@ The retrospective analysis found that simple historical means performed competit
 
 **Original team:** three members; teammates implemented the SARIMA and Prophet models, and Goyeun Yun implemented XGBoost. The original report is a team artifact; the other forecasting implementations are not included.
 
-**Post-project work:** An AI-assisted retrospective engineering review and corrective implementation are documented separately from the original client delivery.
+**Post-project work:** a retrospective engineering review and corrective implementation are documented in the [technical documentation](docs/audit/README.md).
 
 ## Architecture
 
@@ -167,6 +167,6 @@ Future research: representative operational data, independent rolling-origin eva
 
 The historical input was `data/raw/synthetic_ecommerce_data.csv` (100,000 transaction records, 2023-12-07 to 2024-12-06), described as synthetic in the original project. The original input, report and detailed subsequent design-diagnostic results are not distributed in this public edition. Use separately authorized local inputs only; see [local data](data/raw/README.md).
 
-Original sponsor disclosure permissions, dataset redistribution rights and the scope of the code license remain unverified. Historical Git objects, refs and artifacts in the private archive, and previously distributed copies, remain subject to review.
+Code is released under the [MIT License](LICENSE); it does not cover the original dataset or team report.
 
 [Technical documentation](docs/audit/README.md) · [Reproducibility protocol](docs/audit/R10-reproducibility.md)

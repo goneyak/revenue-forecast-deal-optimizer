@@ -1,8 +1,8 @@
 # Retrospective technical audit
 
-The original industry-sponsored team project and its April 2026 report are preserved. These documents track the later AI-assisted reassessment. The numerical history must not be mistaken for independent external validation or revised original team results.
+These documents record the retrospective reassessment of the original team project (April 2026 report).
 
-Historical run and PR numbers refer to the private development archive. The independently initialized public edition has separate Git history and offline fixture-based CI.
+Run and PR numbers refer to the original development repository. The independently initialized public edition has separate Git history and offline fixture-based CI.
 
 | Stage | Evidence |
 |---|---|

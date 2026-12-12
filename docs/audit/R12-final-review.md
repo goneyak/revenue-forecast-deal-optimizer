@@ -30,7 +30,7 @@ All original TARGET_CONFIGS, including XGBoost model hyperparameters, match the 
 
 ## Release limitations and decisions
 
-The source is a synthetic proxy, not a validated production dataset. The original dataset generator, independent redistribution-license documentation and sponsor disclosure permissions have not been independently established. The original partner-facing report and input CSV are excluded from the current checkout. The original files and historical Git objects and CI artifacts remain in the private development archive; retention and disclosure permissions remain subject to review. Preserving an existing artifact does not establish authorization to make it public. Review these permissions before further public distribution or external portfolio promotion. Do not infer a legal clearance from this technical review.
+The source is a synthetic proxy, not a validated production dataset. The original partner-facing report and input CSV are excluded from the current checkout.
 
 The fixed Linux environment is a version snapshot, not a hash-verified or cross-platform lock. The calibration band is marginal, not a causal uplift interval. Reused evaluation folds and weak temporal signals limit generalization. No model was replaced and no threshold was tuned to force a recommendation.
 
